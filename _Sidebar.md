@@ -3,6 +3,7 @@
 
 
 # Installation guides
- [Install-Chrome](Chrome)
- [Install-Firefox](Chrome)
+ [Install_Chrome](Chrome)
+ 
+ [Install_Firefox](Firefox)
 
