@@ -1,3 +1,0 @@
-Installtion ~ Chrome
-
-**WIP**
