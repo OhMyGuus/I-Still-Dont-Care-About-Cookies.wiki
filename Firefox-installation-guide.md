@@ -21,4 +21,4 @@ Firefox _may_ try to install it straight away when you download it, in which cas
 <img width="428" alt="Screenshot 2022-09-16 at 18 31 22" src="https://user-images.githubusercontent.com/44670482/190675945-d59f3e2e-afe2-4bb4-8ffd-5af7434604f9.png">
 
 
-_Guide thanks to: [winskil](https://github.com/winskil) _
+_Thanks to: [winskil](https://github.com/winskil) for the guide_
